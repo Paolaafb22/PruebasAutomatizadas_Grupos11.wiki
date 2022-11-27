@@ -1,14 +1,10 @@
-# Entregables por semana
+# Entregables por semana:
 
-## Semana 1
 
-### [Lanzamiento de la iteración 1](s1_Lanzamiento_iteracion_1)
+## Semana 7:
 
-## Semana 2
+### [Entregable Semana 7](s2_Historias_de_usuario_it1)
 
-### [Distribuir historias de usuario para iteración 1](s2_Historias_de_usuario_it1)
+## Semana 6:
 
-### [Prototipos individuales de la página principal de la aplicación](s2_Prototipos_individuales)
-
-### [Prototipo consolidado de la página principal de la aplicación](s2_Prototipo_consolidado)
-
+### [Entregable Semana 6](s2_Historias_de_usuario_it1)
