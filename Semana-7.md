@@ -10,6 +10,8 @@
 |Rafael Humberto Rodriguez      |rh.rodriguezr1@uniandes.edu.co                                     |
 |Manuel Francisco Vallejo       |mf.vallejo@uniandes.edu.co                                         |
 
+## GENERACION DE DATOS PARA PRUEBAS DE APP GHOST:
+
 ## Instruccion para Ejecución de Test Escenarios:
  
    1. Readme.txt ejecucion test cypress:
@@ -24,15 +26,7 @@
      
       [Readme_playwrigth](https://github.com/Paolaafb22/PruebasAutomatizadas_Grupos11/blob/main/playwright/Readme_playwright.md)
 
-## Instruccion para Ejecución de Reporte VRT Screenshot_Escenarios_test:
 
-      Readme_reporte_VRT:  https://github.com/lwilches/pruebas_automatizadas_vrt_grupo11/blob/main/README.md
-      
-      Repositorio_codigo:  https://github.com/lwilches/pruebas_automatizadas_vrt_grupo11/
-      
-      Codigo Reporte html: https://github.com/lwilches/pruebas_automatizadas_vrt_grupo11/blob/main/resultVrt/2022-11-21T00.02.51.118Z/report.html
-      
-      Carpeta_screenshot_VRT: https://github.com/lwilches/pruebas_automatizadas_vrt_grupo11/tree/main/resultFunctionalTest
       
 
 ## Funcionalidades:
