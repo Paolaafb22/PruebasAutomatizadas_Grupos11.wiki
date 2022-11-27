@@ -10,7 +10,7 @@
 |Rafael Humberto Rodriguez      |rh.rodriguezr1@uniandes.edu.co                                     |
 |Manuel Francisco Vallejo       |mf.vallejo@uniandes.edu.co                                         |
 
-## GENERACION DE DATOS PARA PRUEBAS DE APP GHOST:
+## GENERACION DE DATOS:
 
 ## Instruccion para Ejecución de Test Escenarios:
  
@@ -18,11 +18,8 @@
    
       [Readme_cypress](https://github.com/Paolaafb22/PruebasAutomatizadas_Grupos11/blob/main/cypress/Readme_cypress.txt)
       
-   2. Readmet.txt ejecucion test kraken: 
-      
-      [Readme_kraken](https://github.com/Paolaafb22/PruebasAutomatizadas_Grupos11/blob/main/kraken/Readme_kraken.txt)
    
-   3. Readmet.txt ejecucion test playwrigth: 
+   2. Readmet.txt ejecucion test playwrigth: 
      
       [Readme_playwrigth](https://github.com/Paolaafb22/PruebasAutomatizadas_Grupos11/blob/main/playwright/Readme_playwright.md)
 
