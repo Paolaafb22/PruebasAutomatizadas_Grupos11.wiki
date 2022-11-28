@@ -28,7 +28,7 @@
 
 ## Funcionalidades:
 
-| Identificador | Funcionalidad | Descripción |
+| Id | Funcionalidad | Descripción |
 |-|-|-|
 | F01 | Creación de Posts |  Permite crear un espacio en el cual el usuario personaliza el contenido agregando texto, imágenes y videos   para su publicación.|
 | F02 | Create Tag succes  GHOST |  A través de esta opción del menú principal lateral sección TAGS un user con privelegios puede crear una nueva categoría (TAG) y posteriormente asignar POST a esta categoría. Esta funcionalidad permite tener una clasificación y ordenamiento de nuestros post en el BLOG.|
@@ -40,8 +40,8 @@
 | F08 | Settings Members|Opciones de acceso, suscripción y precios |
 | F09 | Settings Email Newsletter|Personalizar correos electronicos y establecer direcciones de correo electronico|
 | F10 | Crear page | El usuario administrador puede usar la funcionalidad crear page en esta se puede configurar Tag, adicionar texto, imagenes y videos.|
-| F011 | Previsualizar page | El usuario administrador puede usar la funcionalidad crear page y antes de ser publicado tiene la funcionalidad de visualizar el contenido antes de ser publicado.|
-| F012 | Configurar page | El usuario administrador puede usar la funcionalidad crear page y configurar información de acuerdo a sus necesidades como cambiar a URL page, seleccionar tags , la fecha de publicación, las personas que pueden acceder al contenido, los autores, los metadatos|
+| F11 | Previsualizar page | El usuario administrador puede usar la funcionalidad crear page y antes de ser publicado tiene la funcionalidad de visualizar el contenido antes de ser publicado.|
+| F12 | Configurar page | El usuario administrador puede usar la funcionalidad crear page y configurar información de acuerdo a sus necesidades como cambiar a URL page, seleccionar tags , la fecha de publicación, las personas que pueden acceder al contenido, los autores, los metadatos|
 
 ## Listado de escenarios
 
