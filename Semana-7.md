@@ -45,7 +45,7 @@
 
 ## Listado de escenarios
 
-|No|func|Escenario ID|Description|Resultado|Generacion de Datos|Api Automatizacion|Tester|
+|No|func|Escenario ID|Desc|Result|Generacion de Datos|Api|Tester|
 |-|-|-|-|-|-|-|-|
 |1|Crear tag|E001|Crear tag con nombre,datos válidos|POSITIVO|a-priori-mockaroo|cypress|Mario Gomez|
 |2|Crear tag|E002|Crear tag con nombre igual a frontera 191 caracteres|POSITIVO|Aletaorio-faker|cypress|Mario Gomez|
