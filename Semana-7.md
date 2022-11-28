@@ -64,13 +64,13 @@
 
 |No|funcionalidad|Escenario ID|Escenario description|Resultado|Generacion de Datos|Api Automatizacion|Tester|
 |-|-|-|-|-|-|-|-|
-|1|Crear tag|E001|Crear tag con nombre, datos válidos|POSITIVO|a priori -mockaroo|cypress|Mario Gomez|
+|1|Crear tag|E001|Crear tag con nombre, datos válidos|POSITIVO|priori-mockaroo|cypress|Mario Gomez|
 |2|Crear tag|E002|Crear tag con nombre igual a frontera 191 caracteres|POSITIVO|Aletaorio-faker|cypress|Mario Gomez|
-|3|Crear tag|E003|Crear tag con nombre igual a 1 carácter|POSITIVO|a priori -mockaroo|cypress|Mario Gomez|
+|3|Crear tag|E003|Crear tag con nombre igual a 1 carácter|POSITIVO|a-priori-mockaroo|cypress|Mario Gomez|
 |4|Crear tag|E004|Crear tag con nombre mayor a frontera 191 caracteres|NEGATIVO|Pseudo-Aleatorio|cypress|Mario Gomez|
-|5|Crear tag|E005|Crear tag con nombre Vacios|NEGATIVO|a priori -mockaroo|cypress|Mario Gomez|
-|6|Crear tag|E006|Crear tag con nombre datos no validos|POSITIVO|a priori -mockaroo|cypress|Mario Gomez|
-|7|Crear tag|E007|Crear tag con nombre y descripcion, datos válidos|POSITIVO|a priori -mockaroo|cypress|Mario Gomez|
+|5|Crear tag|E005|Crear tag con nombre Vacios|NEGATIVO|a-priori-mockaroo|cypress|Mario Gomez|
+|6|Crear tag|E006|Crear tag con nombre datos no validos|POSITIVO|a-priori-mockaroo|cypress|Mario Gomez|
+|7|Crear tag|E007|Crear tag con nombre y descripcion, datos válidos|POSITIVO|a-priori -mockaroo|cypress|Mario Gomez|
 |8|Crear tag|E008|Crear tag Descripcion igual a frontera 500 caracteres|POSITIVO|Aletaorio-faker|cypress|Mario Gomez|
 |9|Crear tag|E009|Crear tag con descripcion igual a 1 carácter|POSITIVO|a priori -mockaroo|cypress|Mario Gomez|
 |10|Crear tag|E010|Crear tag con descripcion mayor a frontera 500 caracteres|NEGATIVO|Pseudo-Aleatorio|cypress|Mario Gomez|
@@ -124,7 +124,7 @@
 |58|Change Settings|EC28|Settings Emailnewsletter customize Email Address|POSITIVO|Aletaorio-faker|Playwright|Rafael Rodriguez|
 |59|Change Settings|EC29|Settings Navigation Home|POSITIVO|Aletaorio-faker|Playwright|Rafael Rodriguez|
 |60|Change Settings|EC30|Settings Navigation About|POSITIVO|Aletaorio-faker|Playwright|Rafael Rodriguez|
-|61|Create Account|EC31|account_1_create_mail_not_valid   |NEGATIVO|a priori -mockaroo|Playwright|Leonardo Wilches|
+|61|Create Account|EC31|account_1_create_mail_not_valid |NEGATIVO|a priori -mockaroo|Playwright|Leonardo Wilches|
 |62|Create Account|EC32| account_2_create_password_not_valid|NEGATIVO|a priori -mockaroo|Playwright|Leonardo Wilches|
 |63|Create Account|EC33| account_3_create_password_sucessful_valid|POSITIVO|a priori -mockaroo|Playwright|Leonardo Wilches|
 |64|Create Post|EC34| post_1_create_post_without_description_success|POSITIVO|a priori -mockaroo|Playwright|Leonardo Wilches|
