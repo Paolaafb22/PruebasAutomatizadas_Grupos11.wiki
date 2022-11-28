@@ -129,4 +129,5 @@
 |80|F12|E013|Agrega excerpt valido a page|Positivo|Dinamico Api Mockaroo|cypress|
 |81|F12|E014|Agrega titulo valido a page|Positivo|Dinamico Api Mockaroo|cypress|
 |82|F12|E015|Agrega titulo  y descripción valido a page|Positivo|Dinamico Api Mockaroo|cypress|
+|83|F12|E015|Agrega titulo  y descripción valido a page|Positivo|A priori Mockaroo|cypress|
 
