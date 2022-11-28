@@ -28,7 +28,7 @@
 
 ## Funcionalidades:
 
-| Id | Funcionalidad | Descripción |
+| Id | Funcionalidad | Descripción |-|-|-|-|
 |-|-|-|-|-|-|-|
 | F01 | Creación de Posts |  Permite crear un espacio en el cual el usuario personaliza el contenido agregando texto, imágenes y videos   para su publicación.|
 | F02 | Create Tag succes  GHOST |  A través de esta opción del menú principal lateral sección TAGS un user con privelegios puede crear una nueva categoría (TAG) y posteriormente asignar POST a esta categoría. Esta funcionalidad permite tener una clasificación y ordenamiento de nuestros post en el BLOG.|
