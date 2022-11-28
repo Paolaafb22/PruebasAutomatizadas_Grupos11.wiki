@@ -124,3 +124,9 @@
 |75|F10|E008|Crea page y titulo mayor al limite|NEGATIVO|Aletaorio-faker|cypress|
 |76|F10|E009|Crea page y TAG mayor al limite|NEGATIVO|Aletaorio-faker|cypress|
 |77|F12|E010|Publica page con titulo vacio|NEGATIVO|Aletaorio-faker|cypress|
+|78|F12|E0011|Agrega url valido a pageAgrega url valido a page|Positivo|Dinamico Api Mockaroo|cypress|
+|79|F12|E012|Agrega Tag valido a page|Positivo|Dinamico Api Mockaroo|cypress|
+|80|F12|E013|Agrega excerpt valido a page|Positivo|Dinamico Api Mockaroo|cypress|
+|81|F12|E014|Agrega titulo valido a page|Positivo|Dinamico Api Mockaroo|cypress|
+|82|F12|E015|Agrega titulo  y descripción valido a page|Positivo|Dinamico Api Mockaroo|cypress|
+
