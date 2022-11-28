@@ -64,7 +64,8 @@
 
 |No|funcionalidad|Escenario ID|Description|Resultado|Generacion de Datos|Api Automatizacion|Tester|
 |-|-|-|-|-|-|-|-|
-|1|Crear tag|E001|Crear tag con nombre, datos válidos|POSITIVO|a-priori-mockaroo|cypress|Mario Gomez|
+|1|Crear tag|E001|Crear tag con nombre, 
+datos válidos|POSITIVO|a-priori-mockaroo|cypress|Mario Gomez|
 |2|Crear tag|E002|Crear tag con nombre igual a frontera 191 caracteres|POSITIVO|Aletaorio-faker|cypress|Mario Gomez|
 |3|Crear tag|E003|Crear tag con nombre igual a 1 carácter|POSITIVO|a-priori-mockaroo|cypress|Mario Gomez|
 |4|Crear tag|E004|Crear tag con nombre mayor a frontera 191 caracteres|NEGATIVO|Pseudo-Aleatorio|cypress|Mario Gomez|
