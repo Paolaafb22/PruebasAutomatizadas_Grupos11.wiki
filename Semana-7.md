@@ -30,35 +30,18 @@
 
 | Identificador | Funcionalidad | Descripción |
 |-|-|-|
-| F000 | Creación de Posts |  Permite crear un espacio en el cual el usuario personaliza el contenido agregando texto, imágenes y videos   para su publicación.|
-| F001 | Login succes to GHOST |  Permite login a modulo administrador de app Ghost  y acceder a todas las funcionalidades.|
-| F002 | List Tags  GHOST  |  A través de esta opción un user con privilegios de edición y configuración en la plataforma en interfaz principal menu lateral sección TAGS puede listar las Categorias Representadas como TAGS.|
-| F003 | Create Tag succes  GHOST |  A través de esta opción del menú principal lateral sección TAGS un user con privelegios puede crear una nueva categoría (TAG) y posteriormente asignar POST a esta categoría. Esta funcionalidad permite tener una clasificación y ordenamiento de nuestros post en el BLOG.|
-| F004 | Edit GHOST TAG | A través de esta opcin un user con privilegios de edición y configuración en la plataforma en interfaz principal menú lateral sección TAGS puede escoger una categoria TAG de acuerdo a su necesidad y modificar el nombre.|
-| F005 |Borrar Tag GHOST |  A través de esta opción un user con privilegios de edición y configuración en la plataforma en interfaz principal menú lateral sección TAGS puede eleminar una categoria TAG de acuerdo a su necesidad.|
-| F006 | Creación de cuenta | Al abrir la aplicación Ghost (localmente) por primera vez, el usuario es redirigido a una vista de creación de cuenta. Esta cuenta solicita ingresar cuatro campos nombre del nuevo sitio, nombre del usuario, correo de usuario, y contraseña clic en el botón para crear la cuenta.|
-| F007 | Creación de Posts | Permite escribir artículos para su publicación el contenito puede incluir texto, imágenes, y videos.|
-| F008 | Configuración de Posts | Cuando se crea un post permite configurar los siguientes campos la URL del post, los tags asociados al post, la fecha de publicación, las personas que pueden acceder al post, los autores, los metadatos del post, y la publicación en redes sociales.|
-| F009 | Publicación de Posts | Despues de crear/modificar el post se puede publicar a su terminación o agendar para publicar posterioremente.|
-| F010 | previsualizar Posts| Permite tener un primer vistazo antes de publicar el post.|
-| F011 | Settings General|publicación básica y metadatos de sitios de detalles |
-| F012 | Settings Designs|Personalizar el sitio y administrar los temas|
-| F013 | Settings Members|Opciones de acceso, suscripción y precios |
-| F014 | Settings Integration|Hacer que Ghost funcione con aplicaciones y herramientas|
-| F015 | Settings Email Newsletter|Personalizar correos electronicos y establecer direcciones de correo electronico|
-| F016 | Creación member |  Permite crear un usuario para la aplicacion.|
-| F017 | Borrar member |  A través de esta opción un user con privilegios de edición y configuración en la plataforma en interfaz principal menú lateral sección members puede eliminar un member de acuerdo a su necesidad.|
-| F018 | Editar member |  A través de esta opción un user con privilegios de edición y configuración en la plataforma en interfaz principal menú lateral sección members puede editar un member de acuerdo a su necesidad.|
-| F019 | Exportar members |  A través de esta opción un user con privilegios de edición y configuración en la plataforma en interfaz principal menú lateral sección members puede exportar los members de acuerdo a su necesidad.|
-| F020 | Crear page | El usuario administrador puede usar la funcionalidad crear page en esta se puede configurar Tag, adicionar texto, imagenes y videos.|
-| F021 | Previsualizar page | El usuario administrador puede usar la funcionalidad crear page y antes de ser publicado tiene la funcionalidad de visualizar el contenido antes de ser publicado.|
-| F021 | Configurar page | El usuario administrador puede usar la funcionalidad crear page y configurar información de acuerdo a sus necesidades como cambiar a URL page, seleccionar tags , la fecha de publicación, las personas que pueden acceder al contenido, los autores, los metadatos|
-| F022 | Eliminar page | el usuario administrador puede eliminar un page existente antes de eliminar se muestra mensaje de confirmación.|
-| F023 | Despublicar page | El usuario administrador despues de publicar un page tiene la fucionalidad de despublicar el page para no ser visualizado.|
-
-
-
-
+| F01 | Creación de Posts |  Permite crear un espacio en el cual el usuario personaliza el contenido agregando texto, imágenes y videos   para su publicación.|
+| F02 | Create Tag succes  GHOST |  A través de esta opción del menú principal lateral sección TAGS un user con privelegios puede crear una nueva categoría (TAG) y posteriormente asignar POST a esta categoría. Esta funcionalidad permite tener una clasificación y ordenamiento de nuestros post en el BLOG.|
+| F03 | Creación de cuenta | Al abrir la aplicación Ghost (localmente) por primera vez, el usuario es redirigido a una vista de creación de cuenta. Esta cuenta solicita ingresar cuatro campos nombre del nuevo sitio, nombre del usuario, correo de usuario, y contraseña clic en el botón para crear la cuenta.|
+| F04 | Configuración de Posts | Cuando se crea un post permite configurar los siguientes campos la URL del post, los tags asociados al post, la fecha de publicación, las personas que pueden acceder al post, los autores, los metadatos del post, y la publicación en redes sociales.|
+| F05 | Publicación de Posts | Despues de crear/modificar el post se puede publicar a su terminación o agendar para publicar posterioremente.|
+| F06 | previsualizar Posts| Permite tener un primer vistazo antes de publicar el post.|
+| F07 | Settings General|publicación básica y metadatos de sitios de detalles |
+| F08 | Settings Members|Opciones de acceso, suscripción y precios |
+| F09 | Settings Email Newsletter|Personalizar correos electronicos y establecer direcciones de correo electronico|
+| F10 | Crear page | El usuario administrador puede usar la funcionalidad crear page en esta se puede configurar Tag, adicionar texto, imagenes y videos.|
+| F011 | Previsualizar page | El usuario administrador puede usar la funcionalidad crear page y antes de ser publicado tiene la funcionalidad de visualizar el contenido antes de ser publicado.|
+| F012 | Configurar page | El usuario administrador puede usar la funcionalidad crear page y configurar información de acuerdo a sus necesidades como cambiar a URL page, seleccionar tags , la fecha de publicación, las personas que pueden acceder al contenido, los autores, los metadatos|
 
 ## Listado de escenarios
 
