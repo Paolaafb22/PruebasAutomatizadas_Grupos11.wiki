@@ -47,7 +47,7 @@
 
 |No|Func|Escen-ID|Description|Result|Generacion Datos|API|
 |-|-|-|-|-|-|-|
-|1|F01|E001|Crear tag con nombre, datos válidos|POSITIVo|a priori -mockaroo|cypress|
+|1|F01|E001|Crear tag con nombre, datos válidos|POSITIVO|a priori -mockaroo|cypress|
 |2|F02|E002|Crear tag con  nombre   igual a frontera 191 caracteres|POSITIVO|Aletaorio-faker|cypress|
 |3|F03|E003|Crear tag con  nombre   igual a 1 carácter|POSITIVO|a priori -mockaroo|cypress|
 |4|F04|E004|Crear tag con  nombre   mayor a frontera 191 caracteres|NEGATIVO|Pseudo-Aleatorio|cypress|
