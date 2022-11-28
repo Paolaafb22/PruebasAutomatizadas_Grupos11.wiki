@@ -1,6 +1,5 @@
 # Entregables por semana:
 
-
 ## Semana 7:
 
 ### [Entregable Semana 7](Semana-7)
