@@ -45,7 +45,7 @@
 
 ## Listado de escenarios
 
-|No|Func|EscenarioID|Description|Result|Generacion de Datos|API|
+|No|Func|Escen-ID|Description|Result|Generacion Datos|API|
 |-|-|-|-|-|-|-|
 |1|F01|E001|Crear tag con nombre, datos válidos|POSITIVo|a priori -mockaroo|cypress|
 |2|F02|E002|Crear tag con  nombre   igual a frontera 191 caracteres|POSITIVO|Aletaorio-faker|cypress|
