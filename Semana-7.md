@@ -62,38 +62,38 @@
 
 ## Listado de escenarios
 
-|No|funcionalidad|Escenario   ID|Escenario description|Resultado|Generacion de Datos|Api Automatizacion|Tester|
+|No|funcionalidad|Escenario ID|Escenario description|Resultado|Generacion de Datos|Api Automatizacion|Tester|
 |-|-|-|-|-|-|-|-|
 |1|Crear tag|E001|Crear tag con nombre, datos válidos|POSITIVO|a priori -mockaroo|cypress|Mario Gomez|
-|2|Crear tag|E002|Crear tag con  nombre   igual a frontera 191 caracteres|POSITIVO|Aletaorio-faker|cypress|Mario Gomez|
-|3|Crear tag|E003|Crear tag con  nombre   igual a 1 carácter|POSITIVO|a priori -mockaroo|cypress|Mario Gomez|
-|4|Crear tag|E004|Crear tag con  nombre   mayor a frontera 191 caracteres|NEGATIVO|Pseudo-Aleatorio|cypress|Mario Gomez|
+|2|Crear tag|E002|Crear tag con nombre igual a frontera 191 caracteres|POSITIVO|Aletaorio-faker|cypress|Mario Gomez|
+|3|Crear tag|E003|Crear tag con nombre igual a 1 carácter|POSITIVO|a priori -mockaroo|cypress|Mario Gomez|
+|4|Crear tag|E004|Crear tag con nombre mayor a frontera 191 caracteres|NEGATIVO|Pseudo-Aleatorio|cypress|Mario Gomez|
 |5|Crear tag|E005|Crear tag con nombre Vacios|NEGATIVO|a priori -mockaroo|cypress|Mario Gomez|
 |6|Crear tag|E006|Crear tag con nombre datos no validos|POSITIVO|a priori -mockaroo|cypress|Mario Gomez|
 |7|Crear tag|E007|Crear tag con nombre y descripcion, datos válidos|POSITIVO|a priori -mockaroo|cypress|Mario Gomez|
-|8|Crear tag|E008|Crear tag    Descripcion   igual a frontera 500 caracteres|POSITIVO|Aletaorio-faker|cypress|Mario Gomez|
-|9|Crear tag|E009|Crear tag con  descripcion   igual a 1 carácter|POSITIVO|a priori -mockaroo|cypress|Mario Gomez|
-|10|Crear tag|E010|Crear tag con descripcion   mayor a frontera 500 caracteres|NEGATIVO|Pseudo-Aleatorio|cypress|Mario Gomez|
+|8|Crear tag|E008|Crear tag Descripcion igual a frontera 500 caracteres|POSITIVO|Aletaorio-faker|cypress|Mario Gomez|
+|9|Crear tag|E009|Crear tag con descripcion igual a 1 carácter|POSITIVO|a priori -mockaroo|cypress|Mario Gomez|
+|10|Crear tag|E010|Crear tag con descripcion mayor a frontera 500 caracteres|NEGATIVO|Pseudo-Aleatorio|cypress|Mario Gomez|
 |11|Crear tag|E011|Crear tag con description datos no validos|POSITIVO|a priori -mockaroo|cypress|Mario Gomez|
 |12|Crear tag|E012|Crear tag , Meta-Title con datos validos|POSITIVO|a priori -mockaroo|cypress|Mario Gomez|
-|13|Crear tag|E013|Crear tag Meta-title   igual a frontera 191  caracteres|POSITIVO|Aletaorio-faker|cypress|Mario Gomez|
-|14|Crear tag|E014|Crear tag con   Meta-title   igual a 1 carácter|POSITIVO|a priori -mockaroo|cypress|Mario Gomez|
-|15|Crear tag|E015|Crear tag con   Meta-title mayor a frontera 300 caracteres|NEGATIVO|Pseudo-Aleatorio|cypress|Mario Gomez|
+|13|Crear tag|E013|Crear tag Meta-title igual a frontera 191  caracteres|POSITIVO|Aletaorio-faker|cypress|Mario Gomez|
+|14|Crear tag|E014|Crear tag con Meta-title igual a 1 carácter|POSITIVO|a priori -mockaroo|cypress|Mario Gomez|
+|15|Crear tag|E015|Crear tag con Meta-title mayor a frontera 300 caracteres|NEGATIVO|Pseudo-Aleatorio|cypress|Mario Gomez|
 |16|Crear tag|E016|Crear tag con Meta-title datos no validos|POSITIVO|a priori -mockaroo|cypress|Mario Gomez|
 |17|Crear tag|E017|Crear tag con Meta descripcion, datos válidos|POSITIVO|a priori -mockaroo|cypress|Mario Gomez|
-|18|Crear tag|E018|Crear tag   con Meta Descripcion   igual a frontera 500 caracteres|POSITIVO|Aletaorio-faker|cypress|Mario Gomez|
-|19|Crear tag|E019|Crear tag con  Meta descripcion   igual a 1 carácter|POSITIVO|a priori -mockaroo|cypress|Mario Gomez|
-|20|Crear tag|E020|Crear tag con Meta descripcion   mayor a frontera 500 caracteres|NEGATIVO|Pseudo-Aleatorio|cypress|Mario Gomez|
+|18|Crear tag|E018|Crear tag con Meta Descripcion igual a frontera 500 caracteres|POSITIVO|Aletaorio-faker|cypress|Mario Gomez|
+|19|Crear tag|E019|Crear tag con Meta descripcion igual a 1 carácter|POSITIVO|a priori -mockaroo|cypress|Mario Gomez|
+|20|Crear tag|E020|Crear tag con Meta descripcion mayor a frontera 500 caracteres|NEGATIVO|Pseudo-Aleatorio|cypress|Mario Gomez|
 |21|Crear tag|E021|Crear tag con Meta description datos no validos|NEGATIVO|a priori -mockaroo|cypress|Mario Gomez|
 |22|Crear tag|E022|Crear tag con Meta Canonical URL, datos válidos|POSITIVO|a priori -mockaroo|cypress|Mario Gomez|
-|23|Crear tag|E023|Crear tag con Meta  Canonical URL datos no validos|NEGATIVO|a priori -mockaroo|cypress|Mario Gomez|
-|24|Crear tag|E024|Crear tag , twitter-Title con datos validos|POSITIVO|a priori -mockaroo|cypress|Mario Gomez|
-|25|Crear tag|E025|Crear tag twitter-title   igual a frontera 191  caracteres|POSITIVO|Aletaorio-faker|cypress|Mario Gomez|
-|26|Crear tag|E026|Crear tag con   twitter-title   igual a 1 carácter|POSITIVO|a priori -mockaroo|cypress|Mario Gomez|
-|27|Crear tag|E027|Crear tag con   twitter-title mayor a frontera 300 caracteres|NEGATIVO|Pseudo-Aleatorio|cypress|Mario Gomez|
+|23|Crear tag|E023|Crear tag con Meta Canonical URL datos no validos|NEGATIVO|a priori -mockaroo|cypress|Mario Gomez|
+|24|Crear tag|E024|Crear tag ,twitter-Title con datos validos|POSITIVO|a priori -mockaroo|cypress|Mario Gomez|
+|25|Crear tag|E025|Crear tag twitter-title igual a frontera 191  caracteres|POSITIVO|Aletaorio-faker|cypress|Mario Gomez|
+|26|Crear tag|E026|Crear tag con twitter-title igual a 1 carácter|POSITIVO|a priori -mockaroo|cypress|Mario Gomez|
+|27|Crear tag|E027|Crear tag con twitter-title mayor a frontera 300 caracteres|NEGATIVO|Pseudo-Aleatorio|cypress|Mario Gomez|
 |28|Crear tag|E028|Crear tag con twitter-title datos no validos|POSITIVO|a priori -mockaroo|cypress|Mario Gomez|
 |29|Crear tag|E029|Crear tag , twitter-description con datos validos|POSITIVO|a priori -mockaroo|cypress|Mario Gomez|
-|30|Crear tag|E030|Crear tag twitter-Description   igual a frontera 500 caracteres|POSITIVO|Aletaorio-faker|cypress|Mario Gomez|
+|30|Crear tag|E030|Crear tag twitter-Description igual a frontera 500 caracteres|POSITIVO|Aletaorio-faker|cypress|Mario Gomez|
 |31|Change Settings|EC01|Settings general Title & Description|POSITIVO|Aletaorio-faker|Playwright|Rafael Rodriguez|
 |32|Change Settings|EC02|Settings general Title Publication Language|POSITIVO|Aletaorio-faker|Playwright|Rafael Rodriguez|
 |33|Change Settings|EC03|Settings Meta Data  Meta Title|POSITIVO|Aletaorio-faker|Playwright|Rafael Rodriguez|
