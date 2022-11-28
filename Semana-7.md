@@ -62,29 +62,82 @@
 
 ## Listado de escenarios
 
-|Id| tester | Funcionalidad | Requerimiento | Tipo | Nombre | Descripción |
-|-|-|-|-|-|-|-|
-|E0001| Mario Gomez | Login succes to GHOST |Test app Web GHOST. | BDD |Como  usuario 1 inicio sesion web GHOST|Test que permite verificar login con credenciales a app GHOST.|
-|E0002| Mario Gomez | List Tags  GHOST |Test app Web GHOST. | BDD |Como  usuario 1 inicio sesión web y tengo la lista de tags en GHOST|Test que permite verificar login con credenciales a app GHOST y obtener lista de TAGS creados.|
-|E0003| Mario Gomez | Create Tag succes  GHOST |Test app Web GHOST. | BDD |Como  usuario 1 inicio sesion web GHOST y creo tag nuevo con un nombre.|Test que permite verificar login con credenciales a app GHOST , listar los tags creados y crear un nombre. el nombre se parametriza en file properties.|
-|E0004| Mario Gomez | Edit GHOST TAG |Test app Web GHOST. | BDD |Como  usuario 1 inicio sesion web GHOST y edito nombre de TAG. |Test que permite verificar login con credenciales a app GHOST, escoger un tag existente creado y cambiar o repetir nombre.|
-|E0005| Mario Gomez | Borrar Tag GHOST |Test app Web GHOST. | BDD |Como  usuario 1 inicio sesion web GHOST y borro TAG existente.|Test que permite verificar login con credenciales a app GHOST, listar tags, elegir un tag existente y borrarlo. El nombre de TAG es parametrizado en file properties.|
-|E0006| Leonardo Wilches | Crear Post |Test app Web GHOST. | BDD |Como  usuario 1 inicio sesion web GHOST creo un nuevo Post.|**GIVEN** el usuario administrador ingresa a Ghost ingresa al dashboard, **WHEN** Cuando da clic en nuevo Post, escribe un titulo y el texto del contenido **THEN**  el post podria ser publicado|
-|E0007| Paola Forero | Crear Post |Test app Web GHOST. | BDD |Como  usuario 1 inicio sesion web GHOST crea page.|**GIVEN** el usuario administrador ingresa a Ghost ingresa al dashboard, filtra el nombre del post a modificar **WHEN** modificar el titulo o el texto del contenido **THEN**  el post podria ser publicado|
-|E0008| Paola Forero | Configurar Post |Test app Web GHOST. | BDD |Como  usuario 1 inicio sesion web GHOST configuro un nuevo post.|**GIVEN** el usuario administrador ingresa a Ghost ingresa al dashboard, filtra el nombre del post a configurar **WHEN** selecciona el campo de la lista de TAGS **THEN**  el post podria ser publicado con un nuevo tag|
-|E0009| Leonardo Wilches | Eliminar Post |Test app Web GHOST. | BDD |Como  usuario 1 inicio sesion web GHOST elimino un  post.|**GIVEN** el usuario administrador ingresa a Ghost ingresa al dashboard, filtra el nombre del post a eliminar **WHEN** el administrador abre el menú de configuración del editor y selecciona la opción para eliminar el post y confirma la eliminación **THEN**  el post es eliminado|
-|E0009| Paola Forero | Publicar page |Test app Web GHOST. | BDD |Como  usuario 1 inicio sesion web GHOST publico post.|**GIVEN**  el usuario administrador ingresa a Ghost ,  **WHEN** ingresa a un post, selecciona Publicar , **WHEN**  el post deberia verse en la pagina principal|
-|E0011| Rafael Rodriguez | Settings General |Test app Web GHOST. | BDD |Como usuario quiero ingresar a la pagina Ghost y navegar por la opción de Settings general|Test que permite verificar login con credenciales a app Ghost,navegar por la opción de Settings,opción general seleccionar title and description y colocar un texto|
-|E0012| Rafael Rodriguez | Settings Design |Test app Web GHOST. | BDD |Como usuario quiero ingresar a la pagina Ghost y navegar por la opción de Settings Design|Test que permite verificar login con credenciales a app Ghost,navegar por la opción de Settings,opción Design seleccionar brand y en accent Color validar un color|
-|E0013| Rafael Rodriguez | Settings Membership |Test app Web GHOST. | BDD |Como usuario quiero ingresar a la pagina Ghost y navegar por la opción de Settings Members|Test que permite verificar login con credenciales a app Ghost,navegar por la opción de Settings,opción Members seleccionar Customize Portal y en look and feel seleccionar un icono|
-|E0014| Rafael Rodriguez | Settings integrations|Test app Web GHOST. | BDD |Como usuario quiero ingresar a la pagina Ghost y navegar por la opción de Settings integrations|Test que permite verificar login con credenciales a app Ghost,navegar por la opción de Settings,opción integrations seleccionar Ulysses y visualizar la pagina de referencia externa|
-|E0015| Rafael Rodriguez | Email Newsletter|Test app Web GHOST. | BDD |Como usuario quiero ingresar a la pagina Ghost y navegar por la opción de Settings Email Newsletter|Test que permite verificar login con credenciales a app Ghost,navegar por la opción de Settings,opción Email Newsletter seleccionar customize y en el campo name ingresar un texto|
-|E0016| Manuel Vallejo | Create Member succes  GHOST |Test app Web GHOST. | BDD |Como  usuario 1 inicio sesion web GHOST y creo un member nuevo con un nombre.|Test que permite verificar login con credenciales a app GHOST , listar los members creados y crear un nombre. el nombre se parametriza en file properties.|
-|E0017| Manuel Vallejo | Edit GHOST Member |Test app Web GHOST. | BDD |Como  usuario 1 inicio sesion web GHOST y edito nombre de Member. |Test que permite verificar login con credenciales a app GHOST, escoger un Member existente creado y cambiar o repetir nombre.|
-|E0018| Manuel Vallejo | Borrar Member GHOST |Test app Web GHOST. | BDD |Como  usuario 1 inicio sesion web GHOST y borro Member existente.|Test que permite verificar login con credenciales a app GHOST, listar Members, elegir un Member existente y borrarlo. El nombre de Member es parametrizado en file properties.|
-|E0019| Manuel Vallejo | Exportar Members GHOST |Test app Web GHOST. | BDD |Como  usuario 1 inicio sesion web GHOST y exporto los Members existentes.|Test que permite verificar login con credenciales a app GHOST, listar Members y exportarlos.|
-|E0020| Paola Forero | Crear y publicar page |Test app Web GHOST. | BDD |Como  usuario administrador inicio sesion web GHOST crea page y publica contenido|El usuario ingresa a la aplicación Ghost con sus credenciales, selecciona la funcionalidad page, crear un nuevo page adiciona el contenido de su preferencia y clic en publicar|
-|E0021| Paola Forero | Previsualizar page |Test app Web GHOST. | BDD |Como  usuario administrador inicio sesion web GHOST crea page y previsualiza contenido|El usuario ingresa a la aplicación Ghost con sus credenciales, selecciona la funcionalidad page, crear un nuevo page adiciona el contenido de su preferencia y clic en el boton Preview|
-|E0022| Paola Forero | Configurar page |Test app Web GHOST. | BDD |Como  usuario administrador inicio sesion web GHOST crea page y previsualiza contenido|El usuario ingresa a la aplicación Ghost con sus credenciales, selecciona la funcionalidad page, crear un nuevo page adiciona el contenido de su preferencia y clic en configurar alli se puede modificar el contenido deseado|
-|E0023| Paola Forero | Eliminar page  |Test app Web GHOST. | BDD |Como  usuario administrador inicio sesion web GHOST crea page y Eliminar page |El usuario ingresa a la aplicación Ghost con sus credenciales, selecciona la funcionalidad page, crear un nuevo page adiciona el contenido de su preferencia y clic en configurar alli puede seleccionar eliminar y confirmar la eliminación. |
-|E0024| Paola Forero | Despublicar page |Test app Web GHOST. | BDD |Como  usuario administrador inicio sesion web GHOST crea page y publica, despublica contenido|El usuario ingresa a la aplicación Ghost con sus credenciales, selecciona la funcionalidad page, crear un nuevo page adiciona el contenido de su preferencia y clic en publicar al retornar a edición page clic en despublicar|
+|No|funcionalidad|Escenario   ID|Escenario description|Resultado|Generacion de Datos|Api Automatizacion|Tester|
+|-|-|-|-|-|-|-|-|
+|1|Crear tag|E001|Crear tag con nombre, datos válidos|POSITIVO|a priori -mockaroo|cypress|Mario Gomez|
+|2|Crear tag|E002|Crear tag con  nombre   igual a frontera 191 caracteres|POSITIVO|Aletaorio-faker|cypress|Mario Gomez|
+|3|Crear tag|E003|Crear tag con  nombre   igual a 1 carácter|POSITIVO|a priori -mockaroo|cypress|Mario Gomez|
+|4|Crear tag|E004|Crear tag con  nombre   mayor a frontera 191 caracteres|NEGATIVO|Pseudo-Aleatorio|cypress|Mario Gomez|
+|5|Crear tag|E005|Crear tag con nombre Vacios|NEGATIVO|a priori -mockaroo|cypress|Mario Gomez|
+|6|Crear tag|E006|Crear tag con nombre datos no validos|POSITIVO|a priori -mockaroo|cypress|Mario Gomez|
+|7|Crear tag|E007|Crear tag con nombre y descripcion, datos válidos|POSITIVO|a priori -mockaroo|cypress|Mario Gomez|
+|8|Crear tag|E008|Crear tag    Descripcion   igual a frontera 500 caracteres|POSITIVO|Aletaorio-faker|cypress|Mario Gomez|
+|9|Crear tag|E009|Crear tag con  descripcion   igual a 1 carácter|POSITIVO|a priori -mockaroo|cypress|Mario Gomez|
+|10|Crear tag|E010|Crear tag con descripcion   mayor a frontera 500 caracteres|NEGATIVO|Pseudo-Aleatorio|cypress|Mario Gomez|
+|11|Crear tag|E011|Crear tag con description datos no validos|POSITIVO|a priori -mockaroo|cypress|Mario Gomez|
+|12|Crear tag|E012|Crear tag , Meta-Title con datos validos|POSITIVO|a priori -mockaroo|cypress|Mario Gomez|
+|13|Crear tag|E013|Crear tag Meta-title   igual a frontera 191  caracteres|POSITIVO|Aletaorio-faker|cypress|Mario Gomez|
+|14|Crear tag|E014|Crear tag con   Meta-title   igual a 1 carácter|POSITIVO|a priori -mockaroo|cypress|Mario Gomez|
+|15|Crear tag|E015|Crear tag con   Meta-title mayor a frontera 300 caracteres|NEGATIVO|Pseudo-Aleatorio|cypress|Mario Gomez|
+|16|Crear tag|E016|Crear tag con Meta-title datos no validos|POSITIVO|a priori -mockaroo|cypress|Mario Gomez|
+|17|Crear tag|E017|Crear tag con Meta descripcion, datos válidos|POSITIVO|a priori -mockaroo|cypress|Mario Gomez|
+|18|Crear tag|E018|Crear tag   con Meta Descripcion   igual a frontera 500 caracteres|POSITIVO|Aletaorio-faker|cypress|Mario Gomez|
+|19|Crear tag|E019|Crear tag con  Meta descripcion   igual a 1 carácter|POSITIVO|a priori -mockaroo|cypress|Mario Gomez|
+|20|Crear tag|E020|Crear tag con Meta descripcion   mayor a frontera 500 caracteres|NEGATIVO|Pseudo-Aleatorio|cypress|Mario Gomez|
+|21|Crear tag|E021|Crear tag con Meta description datos no validos|NEGATIVO|a priori -mockaroo|cypress|Mario Gomez|
+|22|Crear tag|E022|Crear tag con Meta Canonical URL, datos válidos|POSITIVO|a priori -mockaroo|cypress|Mario Gomez|
+|23|Crear tag|E023|Crear tag con Meta  Canonical URL datos no validos|NEGATIVO|a priori -mockaroo|cypress|Mario Gomez|
+|24|Crear tag|E024|Crear tag , twitter-Title con datos validos|POSITIVO|a priori -mockaroo|cypress|Mario Gomez|
+|25|Crear tag|E025|Crear tag twitter-title   igual a frontera 191  caracteres|POSITIVO|Aletaorio-faker|cypress|Mario Gomez|
+|26|Crear tag|E026|Crear tag con   twitter-title   igual a 1 carácter|POSITIVO|a priori -mockaroo|cypress|Mario Gomez|
+|27|Crear tag|E027|Crear tag con   twitter-title mayor a frontera 300 caracteres|NEGATIVO|Pseudo-Aleatorio|cypress|Mario Gomez|
+|28|Crear tag|E028|Crear tag con twitter-title datos no validos|POSITIVO|a priori -mockaroo|cypress|Mario Gomez|
+|29|Crear tag|E029|Crear tag , twitter-description con datos validos|POSITIVO|a priori -mockaroo|cypress|Mario Gomez|
+|30|Crear tag|E030|Crear tag twitter-Description   igual a frontera 500 caracteres|POSITIVO|Aletaorio-faker|cypress|Mario Gomez|
+|31|Change Settings|EC01|Settings general Title & Description|POSITIVO|Aletaorio-faker|Playwright|Rafael Rodriguez|
+|32|Change Settings|EC02|Settings general Title Publication Language|POSITIVO|Aletaorio-faker|Playwright|Rafael Rodriguez|
+|33|Change Settings|EC03|Settings Meta Data  Meta Title|POSITIVO|Aletaorio-faker|Playwright|Rafael Rodriguez|
+|34|Change Settings|EC04|Settings Meta Data  Meta Title|NEGATIVO|Aletaorio-faker|Playwright|Rafael Rodriguez|
+|35|Change Settings|EC05|Settings Meta Description|POSITIVO|Aletaorio-faker|Playwright|Rafael Rodriguez|
+|36|Change Settings|EC06|Settings Meta Description|NEGATIVO|Aletaorio-faker|Playwright|Rafael Rodriguez|
+|37|Change Settings|EC07|Settings Twitter Card Twitter Tittle|POSITIVO|Aletaorio-faker|Playwright|Rafael Rodriguez|
+|38|Change Settings|EC08|Settings Twitter Card Twitter Tittle|NEGATIVO|Aletaorio-faker|Playwright|Rafael Rodriguez|
+|39|Change Settings|EC09|Settings Twitter Description|POSITIVO|Aletaorio-faker|Playwright|Rafael Rodriguez|
+|40|Change Settings|EC10|Settings Twitter Description|NEGATIVO|Aletaorio-faker|Playwright|Rafael Rodriguez|
+|41|Change Settings|EC11|Setting General Facebook card Facebook Title|POSITIVO|Aletaorio-faker|Playwright|Rafael Rodriguez|
+|42|Change Settings|EC12|Setting General Facebook card Facebook Title|NEGATIVO|Aletaorio-faker|Playwright|Rafael Rodriguez|
+|43|Change Settings|EC13|Setting General Facebook card Facebook Description|POSITIVO|Aletaorio-faker|Playwright|Rafael Rodriguez|
+|44|Change Settings|EC14|Setting General Facebook card Facebook Description|NEGATIVO|Aletaorio-faker|Playwright|Rafael Rodriguez|
+|45|Change Settings|EC15|Setting General Facebook card Social accounts facebook|POSITIVO|Aletaorio-faker|Playwright|Rafael Rodriguez|
+|46|Change Settings|EC16|Setting General Facebook card Social accounts facebook|NEGATIVO|Aletaorio-faker|Playwright|Rafael Rodriguez|
+|47|Change Settings|EC17|Setting General Facebook card Social accounts twitter|POSITIVO|Aletaorio-faker|Playwright|Rafael Rodriguez|
+|48|Change Settings|EC18|Setting General Facebook card Social accounts twitter|NEGATIVO|Aletaorio-faker|Playwright|Rafael Rodriguez|
+|49|Change Settings|EC19|Settings Membership portal settings Look and feel Signup|POSITIVO|Aletaorio-faker|Playwright|Rafael Rodriguez|
+|50|Change Settings|EC20|Settings Membership portal settings Suport email address|POSITIVO|Aletaorio-faker|Playwright|Rafael Rodriguez|
+|51|Change Settings|EC21|Settings Membership portal settings Suport email address|NEGATIVO|Aletaorio-faker|Playwright|Rafael Rodriguez|
+|52|Change Settings|EC22|Settings Emailnewsletter customize name|POSITIVO|Aletaorio-faker|Playwright|Rafael Rodriguez|
+|53|Change Settings|EC23|Settings Emailnewsletter customize name|NEGATIVO|Aletaorio-faker|Playwright|Rafael Rodriguez|
+|54|Change Settings|EC24|Settings Emailnewsletter customize description|POSITIVO|Aletaorio-faker|Playwright|Rafael Rodriguez|
+|55|Change Settings|EC25|Settings Emailnewsletter customize description|NEGATIVO|Aletaorio-faker|Playwright|Rafael Rodriguez|
+|56|Change Settings|EC26|Settings Emailnewsletter customize sender name|POSITIVO|Aletaorio-faker|Playwright|Rafael Rodriguez|
+|57|Change Settings|EC27|Settings Emailnewsletter customize sender name|NEGATIVO|Aletaorio-faker|Playwright|Rafael Rodriguez|
+|58|Change Settings|EC28|Settings Emailnewsletter customize Email Address|POSITIVO|Aletaorio-faker|Playwright|Rafael Rodriguez|
+|59|Change Settings|EC29|Settings Navigation Home|POSITIVO|Aletaorio-faker|Playwright|Rafael Rodriguez|
+|60|Change Settings|EC30|Settings Navigation About|POSITIVO|Aletaorio-faker|Playwright|Rafael Rodriguez|
+|61|Create Account|EC31|account_1_create_mail_not_valid   |NEGATIVO|a priori -mockaroo|Playwright|Leonardo Wilches|
+|62|Create Account|EC32| account_2_create_password_not_valid|NEGATIVO|a priori -mockaroo|Playwright|Leonardo Wilches|
+|63|Create Account|EC33| account_3_create_password_sucessful_valid|POSITIVO|a priori -mockaroo|Playwright|Leonardo Wilches|
+|64|Create Post|EC34| post_1_create_post_without_description_success|POSITIVO|a priori -mockaroo|Playwright|Leonardo Wilches|
+|65|Create Post|EC35| post_2_create_post_with_image_success|POSITIVO|a priori -mockaroo|Playwright|Leonardo Wilches|
+|66|Create Post|EC36| post_3_create_post_basic_success|POSITIVO|a priori -mockaroo|Playwright|Leonardo Wilches|
+|67|Create Post|EC37| post_4_delete_post|POSITIVO|a priori -mockaroo|Playwright|Leonardo Wilches|
+|68|Create Page|E001|Crea page con titulo y descripción|POSITIVO|Aletaorio-faker|cypress|Paola Forero|
+|69|Create Page|E002|Crea page y asigna Tag|POSITIVO|Aletaorio-faker|cypress|Paola Forero|
+|70|Create Page|E003|Crea  y publica page|POSITIVO|Aletaorio-faker|cypress|Paola Forero|
+|71|Create Page|E004|Crea y despublica page|POSITIVO|Aletaorio-faker|cypress|Paola Forero|
+|72|Visualizar Page|E005|Visualiza page publicada|POSITIVO|Aletaorio-faker|cypress|Paola Forero|
+|73|Create Page|E006|Crea page y asigna Tag carácter invalido|NEGATIVO|Aletaorio-faker|cypress|Paola Forero|
+|74|Create Page|E007|Crea page y agrega Excerpt mayor al limite|NEGATIVO|Aletaorio-faker|cypress|Paola Forero|
+|75|Create Page|E008|Crea page y titulo mayor al limite|NEGATIVO|Aletaorio-faker|cypress|Paola Forero|
+|76|Create Page|E009|Crea page y TAG mayor al limite|NEGATIVO|Aletaorio-faker|cypress|Paola Forero|
+|77|Publicar Page|E010|Publica page con titulo vacio|NEGATIVO|Aletaorio-faker|cypress|Paola Forero|
